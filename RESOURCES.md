@@ -31,3 +31,4 @@ David Hofmann, Anthony G. Chesebro, Chris Rackauckas, Lilianne R. Mujica-Parodi,
 Anand Pathak, Scott L. Brincat, Yihan (Sophy) Xiong, Haris Organtzidis, Mason Protter, Vincent Du, Helmut H. Strey, Lilianne R. Mujica-Parodi, Earl K. Miller, Richard Granger. BioRxiv 2026
 
 Publication: [Preprint](https://doi.org/10.64898/2026.06.10.731411)
+Code: [GitHub](https://github.com/Neuroblox/Corticothalamic-propofol-model)
