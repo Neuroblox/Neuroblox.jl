@@ -27,7 +27,7 @@ David Hofmann, Anthony G. Chesebro, Chris Rackauckas, Lilianne R. Mujica-Parodi,
 
    GUI: [GUI](https://nt-cycling.fly.dev/)
 
-4. **Mechanistic simulation identifies predictive dose-dependent biomarkers of propofol anesthesia**,
+4. **A biomimetic model identifies a dose-dependent drug biomarker and generates underlying candidate mechanisms**,
 Anand Pathak, Scott L. Brincat, Yihan (Sophy) Xiong, Haris Organtzidis, Mason Protter, Vincent Du, Helmut H. Strey, Lilianne R. Mujica-Parodi, Earl K. Miller, Richard Granger. BioRxiv 2026
 
    Publication: [Preprint](https://doi.org/10.64898/2026.06.10.731411)
